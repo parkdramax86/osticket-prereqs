@@ -6,10 +6,6 @@
 This is an easy guide to installing a help desk ticketing system called osTicket.<br/>
 
 
-<h2> Files You Need to Download</h2>
-
-- ### [Download Now](https://drive.google.com/drive/u/2/folders/1APMfNyfNzcxZC6EzdaNfdZsUwxWYChf6) 📁
-
 <h2> Software & Technologies Used</h2>
 
 - Windows 11 (Build 25H2)
@@ -167,7 +163,7 @@ This is an easy guide to installing a help desk ticketing system called osTicket
 	Enable: php_opcache.dll:
 </p>
 <p>
-	<img src="https://imgur.com/a/nrQo0kz" height="75%" width="100%"/>
+	<img src="http://imgur.com/a/ixlRH2s" height="75%" width="100%"/>
 </p>
 <br />
 <br />
