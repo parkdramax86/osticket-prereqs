@@ -5,14 +5,9 @@
 <h1> How to Install osTicket </h1>
 This is an easy guide to installing a help desk ticketing system called osTicket.<br/>
 
-
-<h2> Files You Need to Download</h2>
-
-- ### [Download Now](https://drive.google.com/drive/u/2/folders/1APMfNyfNzcxZC6EzdaNfdZsUwxWYChf6) 📁
-
 <h2> Software & Technologies Used</h2>
 
-- Windows 10 (Build 19044)
+- Windows 11 (Build 25H2)
 - Microsoft Azure (Virtual Machines)
 - Remote Desktop (RDP)
 - Internet Information Services (IIS)
